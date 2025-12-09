@@ -1,0 +1,14 @@
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\bin\Debug\net10.0\SkywroxIntern.exe
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\bin\Debug\net10.0\SkywroxIntern.deps.json
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\bin\Debug\net10.0\SkywroxIntern.runtimeconfig.json
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\bin\Debug\net10.0\SkywroxIntern.dll
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\bin\Debug\net10.0\SkywroxIntern.pdb
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.AssemblyInfoInputs.cache
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.AssemblyInfo.cs
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.csproj.CoreCompileInputs.cache
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.dll
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\refint\SkywroxIntern.dll
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.pdb
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\SkywroxIntern.genruntimeconfig.cache
+C:\Users\Yoga Wyas Pramudita\dotnetLearn\SkywroxIntern\obj\Debug\net10.0\ref\SkywroxIntern.dll
